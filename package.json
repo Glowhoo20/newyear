@@ -2,6 +2,10 @@
   "name": "yilbasi-2027-parti",
   "version": "1.0.0",
   "description": "Kış Gecesi — QR ile katılım sağlanan, canlı geri sayımlı, puan tablolu, 6 mini oyunlu ve YouTube TV entegreli Yılbaşı parti oyunu.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Glowhoo20/newyear.git"
+  },
   "license": "MIT",
   "private": true,
   "type": "module",

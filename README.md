@@ -46,8 +46,8 @@ Soğuk neon ekranlar yerine sıcak **Kış Gecesi** masa oyunu estetiğiyle tasa
 ### Kurulum ve Çalıştırma
 
 ```bash
-git clone <repo-url>
-cd <klasör-adı>
+git clone https://github.com/Glowhoo20/newyear.git
+cd newyear
 npm install
 npm run prod
 ```
