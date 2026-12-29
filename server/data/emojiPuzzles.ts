@@ -1,0 +1,278 @@
+export interface EmojiPuzzle {
+  emojis: string;
+  category: string;
+  hint: string;
+  options: [string, string, string, string];
+  correctIndex: 0 | 1 | 2 | 3;
+}
+
+export const EMOJI_PUZZLES: EmojiPuzzle[] = [
+  // Türk Filmleri
+  {
+    emojis: '👨‍🏫 🔔 🎒 🤣',
+    category: 'Türk Filmi',
+    hint: 'Rıfat Ilgaz’ın unutulmaz eseri, İnek Şaban & Mahmut Hoca',
+    options: ['Hababam Sınıfı', 'Neşeli Günler', 'Süt Kardeşler', 'Tosun Paşa'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🥒 🍋 😠 ⚔️',
+    category: 'Türk Filmi',
+    hint: 'Turşu suyu mu, sirke mi? Şener Şen & Münir Özkul efsanesi',
+    options: ['Gülen Gözler', 'Neşeli Günler', 'Bizim Aile', 'Aile Şerefi'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🚀 👽 🧶 🇹🇷',
+    category: 'Türk Filmi',
+    hint: 'Cem Yılmaz’ın uzayda geçen efsane halı satıcısı komedisi',
+    options: ['A.R.O.G', 'Yahşi Batı', 'G.O.R.A.', 'Arif V 216'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🐄 👑 🏰 🛁',
+    category: 'Türk Filmi',
+    hint: 'Gulyabani ve konak karmaşasıyla ünlü Kemal Sunal filmi',
+    options: ['Kibar Feyzo', 'Şabanoğlu Şaban', 'Kapıcılar Kralı', 'Süt Kardeşler'],
+    correctIndex: 3,
+  },
+  {
+    emojis: '👰 🌊 🧣 ❤️',
+    category: 'Türk Filmi',
+    hint: '“Sevgi neydi? Sevgi iyilikti, dostluktu, emekti…”',
+    options: ['Selvi Boylum Al Yazmalım', 'Ah Nerede', 'Çalıkuşu', 'Vesikalı Yarim'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🏃 🏜️ 🐴 🥇',
+    category: 'Türk Filmi',
+    hint: 'Mısır’daki yeşil vadiye ulaşmak için yarışan iki paşa',
+    options: ['Davaro', 'Tosun Paşa', 'Korkusuz Korkak', 'Çöpçüler Kralı'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🏢 🧹 🔑 😏',
+    category: 'Türk Filmi',
+    hint: 'Apartman sakinlerini parmağında oynatan kurnaz görevli Seyit',
+    options: ['Kibar Feyzo', 'Çöpçüler Kralı', 'Kapıcılar Kralı', 'Zübük'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '💣 😨 💸 💼',
+    category: 'Türk Filmi',
+    hint: 'Ömrünün az kaldığını sanıp bir anda cesurlaşan Mülayim’in hikayesi',
+    options: ['Babasının Oğlu', 'Banker Bilo', 'Sahte Kabadayı', 'Korkusuz Korkak'],
+    correctIndex: 3,
+  },
+  // Türk Şarkıları
+  {
+    emojis: '😘 😘 💋 💃',
+    category: 'Türk Şarkısı',
+    hint: '1997’den beri tüm dünyanın bildiği Tarkan klasiği',
+    options: ['Şımarık', 'Kuzu Kuzu', 'Dudu', 'Yolla'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🌹 💗 🎶 😢',
+    category: 'Türk Şarkısı',
+    hint: 'Barış Manço’nun unutulmaz duygusal klasiği',
+    options: ['Dağlar Dağlar', 'Gülpembe', 'Unutamadım', 'Hal Hal'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🥁 🔊 🎉 💃',
+    category: 'Türk Şarkısı',
+    hint: 'Gülşen’in tüm yazları inleten yüksek tempolu hiti',
+    options: ['Bangır Bangır', 'Dan Dan', 'İltimas', 'Yurtta Aşk'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🥁 💃 🇹🇷 🏆',
+    category: 'Türk Şarkısı',
+    hint: 'Hadise’nin 2009 Eurovision’da söylediği hareketli şarkı',
+    options: ['Düm Tek Tek', 'Deli Oğlan', 'Prenses', 'Sıfır Tolerans'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '😍 👩 👑 💘',
+    category: 'Türk Şarkısı',
+    hint: 'Kenan Doğulu klasiği: “___ bir tek seni seçtim”',
+    options: ['Çakkıdı', 'Tutamıyorum Zamanı', 'Güzeller İçinden', 'Aşk Kokusu'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '😊 🌧️ ☀️ 🌈',
+    category: 'Türk Şarkısı',
+    hint: 'Sezen Aksu’nun umut dolu klasiği: “Bulutlar gitsin!”',
+    options: ['Firuze', 'Gülümse', 'Sarı Odalar', 'Belalım'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🐑 🐑 🎶 🕺',
+    category: 'Türk Şarkısı',
+    hint: '“İşte ___ ___ geldim!”',
+    options: ['Şıkıdım', 'Dudu', 'Kuzu Kuzu', 'Öp'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🕺 💃 ⚡ 🔥',
+    category: 'Türk Şarkısı',
+    hint: 'Edis’in sahneleri yakan yüksek enerjili dans hiti',
+    options: ['Benim Ol', 'Çok Çok', 'Arıyorum', 'Martılar'],
+    correctIndex: 3,
+  },
+  // Atasözü & Deyimler
+  {
+    emojis: '💧 💧 🏞️',
+    category: 'Atasözü',
+    hint: 'Küçük birikimler zamanla büyük sonuçlar doğurur',
+    options: [
+      'Damlaya damlaya göl olur',
+      'Akıntıya kürek çekmek',
+      'Taşıma suyla değirmen dönmez',
+      'Su uyur düşman uyumaz',
+    ],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🔥 💨 🪵',
+    category: 'Atasözü',
+    hint: 'Ortada bir sebep yoksa dedikodu da çıkmaz',
+    options: [
+      'Ateşle barut yan yana durmaz',
+      'Ateş olmayan yerden duman çıkmaz',
+      'Kendi düşen ağlamaz',
+      'Ağaç yaşken eğilir',
+    ],
+    correctIndex: 1,
+  },
+  {
+    emojis: '👀 🚫 ❤️ 🚫',
+    category: 'Atasözü',
+    hint: 'Uzaklık zamanla bağları zayıflatır',
+    options: [
+      'Göz var nizam var',
+      'Sakla samanı gelir zamanı',
+      'Gözden ırak olan gönülden de ırak olur',
+      'İki karpuz bir koltuğa sığmaz',
+    ],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🐜 ☀️ 🦗 ❄️',
+    category: 'Atasözü',
+    hint: 'Hazırlıklı olmak gerekir, zor günler gelir',
+    options: [
+      'Ayağını yorganına göre uzat',
+      'Acele işe şeytan karışır',
+      'İşleyen demir ışıldar',
+      'Ağustos böceği ile karınca',
+    ],
+    correctIndex: 3,
+  },
+  {
+    emojis: '🍎 🌳 ⬇️',
+    category: 'Atasözü',
+    hint: 'Çocuklar genellikle anne-babasına benzer',
+    options: [
+      'Armut dibine düşer',
+      'Üzüm üzüme baka baka kararır',
+      'Bakarsan bağ olur',
+      'Meyve veren ağaç taşlanır',
+    ],
+    correctIndex: 0,
+  },
+  {
+    emojis: '😴 🐎 🏠 🚫',
+    category: 'Atasözü',
+    hint: 'Tembelliğe yer yok, erkenci kazanır',
+    options: [
+      'Acele işe şeytan karışır',
+      'Erken kalkan yol alır',
+      'Evdeki hesap çarşıya uymaz',
+      'İşleyen demir pas tutmaz',
+    ],
+    correctIndex: 1,
+  },
+  {
+    emojis: '💰 🦶 🛏️',
+    category: 'Atasözü',
+    hint: 'Harcamalarını gelirine göre planla',
+    options: [
+      'Para parayı çeker',
+      'Ucuz etin yahnisi yavan olur',
+      'Ayağını yorganına göre uzat',
+      'Damlaya damlaya göl olur',
+    ],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🐕 🗣️ 🪵',
+    category: 'Deyim',
+    hint: 'Birinden bahsederken tam o anda çıkagelmesi',
+    options: [
+      'Kurdu kuzu sanmak',
+      'Sürüden ayrılanı kurt kapar',
+      'Ağız aramak',
+      'İti an çomağı hazırla',
+    ],
+    correctIndex: 3,
+  },
+  // Yılbaşı & Dünya Sineması
+  {
+    emojis: '👦 🏠 😱 🎄',
+    category: 'Yılbaşı Filmi',
+    hint: 'Ailesi Paris’e gidince hırsızlara tuzaklar kuran Kevin',
+    options: ['Evde Tek Başına', 'Kutup Ekspresi', 'Grinç', 'Elf'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '💚 👹 🎁 ❄️',
+    category: 'Yılbaşı Filmi',
+    hint: 'Yılbaşı sevincini çalmaya çalışan yeşil huysuz kahraman',
+    options: ['Klaus', 'Grinç', 'Frozen', 'Scrooge'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🚂 🎫 ❄️ 🎅',
+    category: 'Yılbaşı Filmi',
+    hint: 'Gece yarısı Kuzey Kutbu’na hareket eden büyülü tren',
+    options: ['Karmakarışık', 'Neşeli Ayaklar', 'Kutup Ekspresi', 'Buz Devri'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🔢 🎱 🧺 👨‍👩‍👧‍👦',
+    category: 'Yılbaşı Klasiği',
+    hint: '“Birinci çinko, ikinci çinko ve...”',
+    options: ['Okey', 'Tabu', 'Sessiz Sinema', 'Tombala'],
+    correctIndex: 3,
+  },
+  {
+    emojis: '🥂 🕙 🕚 🕛',
+    category: 'Yılbaşı Klasiği',
+    hint: '10, 9, 8... herkesin hep bir ağızdan bağırdığı an',
+    options: ['Geri Sayım', 'Havai Fişek', 'Hediye Çekilişi', 'Yılbaşı Yemeği'],
+    correctIndex: 0,
+  },
+  {
+    emojis: '🚢 🧊 💔 🎻',
+    category: 'Dünya Filmi',
+    hint: '1997 yapımı, Jack ve Rose’un buzdağıyla biten efsane aşkı',
+    options: ['Avatar', 'Titanik', 'Başlangıç', 'Korsanlar'],
+    correctIndex: 1,
+  },
+  {
+    emojis: '🧙‍♂️ 💍 🌋 🧝',
+    category: 'Dünya Filmi',
+    hint: '“Tek Yüzük hepsine hükmedecek!”',
+    options: ['Harry Potter', 'Narnia Günlükleri', 'Yüzüklerin Efendisi', 'Hobbit'],
+    correctIndex: 2,
+  },
+  {
+    emojis: '🦁 👑 🌅 🐒',
+    category: 'Animasyon',
+    hint: 'Simba’nın büyüme ve tahtını geri alma hikayesi',
+    options: ['Madagaskar', 'Orman Çocuğu', 'Bambi', 'Aslan Kral'],
+    correctIndex: 3,
+  },
+];
